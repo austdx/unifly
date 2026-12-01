@@ -548,8 +548,8 @@ commit.
 3. **Never bypass hooks** with `--no-verify`, `--no-gpg-sign`, or similar.
    If a hook fails, investigate. Do not route around it.
 4. **Never commit secrets, API keys, or the `token/` directory.** That
-   directory is `.gitignore`d but guard against accidental `git add -A`.
-   Prefer adding files by name.
+   directory is `.gitignore`d. Stage explicit paths (house rule
+   `no-git-add-all`).
 5. **Never commit `docs/plans/`**. It is a scratch area for design notes
    and tracking docs that should not ship. Treat it like a gitignored
    notebook even though it is not currently gitignored.
